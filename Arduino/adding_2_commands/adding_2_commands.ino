@@ -8,6 +8,7 @@
 #include <Wire.h>
 #include <SPI.h>
 #include <SD.h>
+
 AudioPlaySdWav           playWav1;
 // Use one of these 3 output types: Digital I2S, Digital S/PDIF, or Analog DAC
 AudioOutputI2S           audioOutput;
@@ -68,7 +69,7 @@ void loop() {
     tststr = comm.substring(int(comm.indexOf('_')) + 1);
     float vol = tststr.toFloat();
     sgtl5000_1.volume(vol);
-    if (command.equals("1")) {
+    if (command.equals("4")) {
       playFile("TEST.WAV");  // filenames are always uppercase 8.3 format
     }
   }

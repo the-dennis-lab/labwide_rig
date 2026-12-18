@@ -1604,7 +1604,7 @@ def process(value):
             </Expression>
             <Expression xsi:type="Combinator">
               <Combinator xsi:type="IntProperty">
-                <Value>128</Value>
+                <Value>1</Value>
               </Combinator>
             </Expression>
             <Expression xsi:type="ipy:PythonTransform">
@@ -1625,7 +1625,7 @@ def process(value):
             </Expression>
             <Expression xsi:type="Combinator">
               <Combinator xsi:type="port:SerialWriteLine">
-                <port:PortName>COM32</port:PortName>
+                <port:PortName>COM20</port:PortName>
                 <port:NewLine>\r\n</port:NewLine>
               </Combinator>
             </Expression>
